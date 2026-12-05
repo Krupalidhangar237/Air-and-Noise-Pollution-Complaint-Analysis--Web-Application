@@ -1,0 +1,29 @@
+﻿# Environment variables and API keys
+.env
+.env.*
+*.env
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Node modules and builds
+node_modules/
+dist/
+build/
+.vite/
+
+# System and logs
+*.log
+.DS_Store
+Thumbs.db
